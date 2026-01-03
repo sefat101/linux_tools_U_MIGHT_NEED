@@ -1,6 +1,6 @@
 # Project Code Dump Tool (Python & Bash)
 
-A simple Python utility that scans a source directory (e.g., `src/`) and extracts code from selected file types (default: `.cpp`, `.h`, `.ino`) into a single text file.
+A simple Python & Bash utility that scans a source directory (e.g., `src/`) and extracts code from selected file types (default: `.cpp`, `.h`, `.ino`) into a single text file.
 
 This is useful when you want to:
 - share your full project code easily
